@@ -25,3 +25,13 @@ button {
   transition: background-size 0.8s ease;
 }
 
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+button.bajada {
+  background-size: 100% 100%;
+
+}
+
