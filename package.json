@@ -1,5 +1,5 @@
 {
-  "name": "proj-persiana",
+  "name": "projecto-persiana",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:proj-persiana": "node dist/proj-persiana/server/server.mjs"
+    "serve:ssr:projecto-persiana": "node dist/projecto-persiana/server/server.mjs"
   },
   "private": true,
   "dependencies": {

@@ -1,0 +1,68 @@
+:host {
+  display: grid;
+  gap: 24px;
+  padding: 32px 28px;
+  border-radius: 12px;
+  background: #F2E6CE;
+  border: 2px solid #D99873;
+  color: #A65353;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.titulo {
+  margin: 0 0 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Estado de la luz (solo texto) */
+.luz {
+  padding: 20px 16px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  background: #F2EDE4;
+  border: 2px solid #D99873;
+}
+
+.luz .apagada {
+  color: #BFA584;
+}
+
+.luz .encendida {
+  font-weight: bold;
+}
+
+/* Sin corriente general */
+.luz.desenchufada {
+  opacity: 0.5;
+}
+
+/* Botón */
+.boton2 {
+  margin: 4px 0;
+}
+
+.boton2 button {
+  cursor: pointer;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #F2EDE4;
+  background: #A65353;
+}
+
+.boton2 button:hover:not(:disabled) {
+  background: #D99873;
+}
+
+.boton2 button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+app-persiana {
+  display: block;
+}

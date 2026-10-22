@@ -1,0 +1,20 @@
+<p class="titulo">HABITACIÓN</p>
+
+<div class="luz" [class.desenchufada]="!enchufada()">
+  @if (enchufada() && conectada) {
+    <span class="bombilla encendida">Habitación encendida</span>
+  } @else {
+    <span class="bombilla apagada">Habitación apagada</span>
+  }
+</div>
+
+<div class="boton2">
+  <button [disabled]="!enchufada()" (click)="onConectarDesconectar()">
+    {{ conectada ? 'Desconectar' : 'Conectar' }}
+  </button>
+</div>
+
+<app-persiana
+  [abrirCerrar]="enchufada() && conectada"
+  (estadoPersiana)="onCambiosPersiana($event)"
+></app-persiana>

@@ -1,0 +1,19 @@
+<p>PERSIANA</p>
+
+<div class="luz" [class.desenchufada]="!abrirCerrar()">
+  @if (abrirCerrar() && conectada) {
+    <span class="persiana subida">Persiana Subida</span>
+  } @else {
+    <span class="persiana bajada">Persiana Bajada</span>
+  }
+</div>
+
+<div class="boton2">
+  <button [class.bajada]="!conectada"
+  [disabled]="!abrirCerrar()"
+  (click)="onAbrirCerrar()">
+    {{ conectada ? 'Bajar' : 'Subir' }}
+  </button>
+</div>
+
+

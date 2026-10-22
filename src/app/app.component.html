@@ -1,9 +1,24 @@
-<div class="header">
-  <div class="estado">
+<div class="cabecera">
+  <p>CONTROL DE VIVIENDA</p>
 
+  <div class="boton">
+    @if (enchufado) {
+      <button class="btn-off" (click)="onDesconectar()">Desconectar</button>
+    } @else {
+      <button class="btn-on" (click)="onConectar()">Conectar</button>
+    }
+  </div>
+
+  <div class="estado">
+    @if (enchufado) {
+      <span class="on">Corriente General: Conectado</span>
+    } @else {
+      <span class="off">Corriente General: Desconectado</span>
+    }
   </div>
 </div>
 
-<app-habitacion>
-
-</app-habitacion>
+<app-habitacion
+  [enchufada]="enchufado"
+  (estadoVivienda)="onCambiosEstadoVivienda($event)"
+></app-habitacion>

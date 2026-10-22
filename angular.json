@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "proj-persiana": {
+    "projecto-persiana": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -13,7 +13,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/proj-persiana",
+            "outputPath": "dist/projecto-persiana",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -67,10 +67,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "proj-persiana:build:production"
+              "buildTarget": "projecto-persiana:build:production"
             },
             "development": {
-              "buildTarget": "proj-persiana:build:development"
+              "buildTarget": "projecto-persiana:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -102,6 +102,6 @@
     }
   },
   "cli": {
-    "analytics": "bbcd1da6-98ed-4c6c-ab03-26180a4d7a0b"
+    "analytics": "98751305-a36f-4398-a830-b3e28741e74d"
   }
 }

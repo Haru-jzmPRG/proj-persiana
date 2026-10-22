@@ -1,0 +1,27 @@
+:host {
+  display: grid;
+  justify-items: center;
+}
+
+button {
+  width: 180px;
+  height: 120px;
+  cursor: pointer;
+  border: 3px solid #A65353;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #A65353;
+
+  /* Fondo base (persiana subida: cuadrado vacío) */
+  background-color: #F2EDE4;
+
+  /* Color de relleno, que empieza con altura 0 arriba */
+  background-image: linear-gradient(#D99873, #D99873);
+  background-repeat: no-repeat;
+  background-position: top;
+  background-size: 100% 0%;
+
+  transition: background-size 0.8s ease;
+}
+

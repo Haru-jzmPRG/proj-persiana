@@ -1,0 +1,72 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 16px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  color: #A65353;
+  background: #BFA584;
+}
+
+/* Tarjeta de control */
+.cabecera {
+  width: 100%;
+  max-width: 500px;
+  padding: 32px 28px;
+  border-radius: 12px;
+  background: #F2E6CE;
+  border: 2px solid #D99873;
+  display: grid;
+  gap: 24px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.cabecera > p {
+  margin: 0;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Botones */
+.boton button {
+  cursor: pointer;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #F2EDE4;
+  background: #A65353;
+}
+
+.boton button:hover {
+  background: #D99873;
+}
+
+/* Estado */
+.estado span {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 8px;
+  border: 2px solid #D99873;
+}
+
+.estado .on {
+  background: #F2EDE4;
+}
+
+.estado .off {
+  background: #D99873;
+}
+
+app-habitacion {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+}
